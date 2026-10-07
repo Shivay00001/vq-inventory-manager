@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VQ Inventory Manager</title>
+<meta name="description" content="Standalone, offline-first inventory management: products, multi-warehouse stock, purchase orders, movement ledger, valuation reports.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>📦 VQ Inventory</h1>
+      <small>offline-first · v1.0</small>
+    </div>
+    <nav class="nav">
+      <button data-view="dashboard">📊 <span>Dashboard</span></button>
+      <button data-view="products">🏷️ <span>Products</span></button>
+      <button data-view="warehouses">🏭 <span>Warehouses</span></button>
+      <button data-view="stock">🔁 <span>Stock movements</span></button>
+      <button data-view="pos">🧾 <span>Purchase orders</span></button>
+      <button data-view="vendors">🤝 <span>Vendors</span></button>
+      <button data-view="reports">📈 <span>Reports</span></button>
+      <button data-view="settings">⚙️ <span>Settings</span></button>
+    </nav>
+    <div class="side-foot">Data stays in your browser.<br>No account · no cloud · ₹0/mo.</div>
+  </aside>
+  <main class="main" id="view"></main>
+</div>
+
+<div class="modal-back" id="modal"><div id="modal-box"></div></div>
+<div id="toast"></div>
+
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
