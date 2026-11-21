@@ -1,5 +1,7 @@
 # VQ Inventory Manager
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Standalone, offline-first inventory management for small businesses — modeled on Zoho Inventory's core workflow. One HTML page + localStorage. No backend, no accounts, no monthly fee.
 
 ## Run it
